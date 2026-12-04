@@ -329,7 +329,7 @@ strong { color: var(--ink); font-weight: 600; }
     border-color: var(--rule-strong);
 }
 
-.news-card.pinned { border-color: var(--accent); background: var(--bg); }
+.news-card:first-child { border-color: var(--accent); background: var(--bg); }
 
 .news-date {
     display: block;
@@ -344,9 +344,9 @@ strong { color: var(--ink); font-weight: 600; }
     border-bottom: 1px solid var(--rule);
 }
 
-.news-card.pinned .news-date { color: var(--accent); border-bottom-color: var(--accent-ring); }
+.news-card:first-child .news-date { color: var(--accent); border-bottom-color: var(--accent-ring); }
 
-.news-card.pinned .news-date::before { content: '● '; font-size: 9px; vertical-align: .12em; }
+.news-card:first-child .news-date::before { content: '● '; font-size: 9px; vertical-align: .12em; }
 
 .news-body { font-size: 13.5px; line-height: 1.6; color: var(--text); }
 
@@ -397,6 +397,7 @@ strong { color: var(--ink); font-weight: 600; }
 .pub-item[hidden] { display: none; }
 
 .pub-thumb {
+    position: relative;
     flex: 0 0 190px;
     width: 190px;
     border: 1px solid var(--rule);
@@ -408,6 +409,21 @@ strong { color: var(--ink); font-weight: 600; }
 .pub-thumb:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
 .pub-thumb img { display: block; width: 100%; height: auto; }
 .pub-thumb--paper img { height: 119px; object-fit: cover; object-position: center top; }
+.pub-thumb-label {
+    position: absolute;
+    z-index: 1;
+    top: 5px;
+    left: 5px;
+    padding: 3px 6px;
+    border-radius: 4px;
+    background: var(--accent);
+    color: #fff;
+    font-family: var(--font-ui);
+    font-size: 10px;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: .04em;
+}
 
 .pub-details { flex: 1; min-width: 0; }
 
@@ -624,6 +640,7 @@ strong { color: var(--ink); font-weight: 600; }
     box-shadow: 0 0 0 1px rgba(0, 0, 0, .1);
     flex: none;
 }
+.fp-flag-emoji { width: auto; height: auto; font-size: 17px; line-height: 1; box-shadow: none; }
 .fp-tip-head { display: flex; align-items: center; gap: 7px; }
 .fp-tip-city { font-size: 12.5px; font-weight: 600; color: var(--ink); }
 .fp-tip-base {

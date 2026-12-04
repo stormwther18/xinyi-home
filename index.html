@@ -113,12 +113,8 @@
         <a href="https://www.polyu.edu.hk/dsai/">Department of Data Science and Artificial Intelligence</a>
         at <a href="https://www.polyu.edu.hk/">The Hong Kong Polytechnic University</a>, mentored by
         <a href="https://www.polyu.edu.hk/dsai/people/academic-staff/jiangbinyan/">Prof. Binyan Jiang</a>.
-      </p>
-      <p>
-        My current research focuses on post-training for multimodal foundation models, particularly
-        on-policy distillation for flow matching models. I aim to build post-training algorithms on
-        a statistical machine learning framework, and validate them through large-scale experiments
-        and evals to understand when and why they remain reliable at foundation-model scale.
+        My current research focuses on post-training for foundation models, particularly
+        on-policy distillation for flow matching models.
       </p>
     </section>
 
@@ -129,7 +125,14 @@
       </div>
 
       <div class="news-strip">
-        <article class="news-card pinned">
+        <article class="news-card">
+          <span class="news-date">Dec 2026</span>
+          <div class="news-body">
+            Our paper <a href="https://arxiv.org/abs/2607.25718">“Tools Are Not Islands: Set-Level Tool Retrieval for LLM Agents via Query-Conditioned Hyperedge Prediction”</a> was accepted to the AAAI 2027 main track! See you in Montréal next February.
+          </div>
+        </article>
+
+        <article class="news-card">
           <span class="news-date">Oct 2026</span>
           <div class="news-body">
             Our paper <a href="https://arxiv.org/abs/2610.23053">“Unifying Embodied Foundation Models via a Model-to-Policy Formulation”</a> is on arXiv. It provides a unified formulation for embodied AI paradigms, including vision-language-action models (VLAs) and world-action models (WAMs).
@@ -154,8 +157,8 @@
         <article class="news-card">
           <span class="news-date">Jul 2026</span>
           <div class="news-body">
-            <a href="https://arxiv.org/abs/2607.25718">HYSET</a> is on arXiv and under review at
-            AAAI 2027: set-level tool retrieval for LLM agents, cast as query-conditioned hyperedge
+            <a href="https://arxiv.org/abs/2607.25718">HYSET</a> is on arXiv: set-level tool retrieval
+            for LLM agents, cast as query-conditioned hyperedge
             prediction. Code, model, and a live demo are released.
           </div>
         </article>
@@ -173,7 +176,7 @@
           <span class="news-date">May 2026</span>
           <div class="news-body">
             <a href="https://arxiv.org/abs/2605.16836">HYVINT</a>, our intensity-driven hypergraph
-            generative model, is on arXiv and under review at AAAI 2027.
+            generative model, is on arXiv.
           </div>
         </article>
 
@@ -202,6 +205,29 @@
         <button class="pub-filter" type="button" data-filter="statml" aria-pressed="false">Statistical Machine Learning</button>
       </div>
 
+      <article class="pub-item" data-tags="all agent statml">
+        <a class="pub-thumb" href="https://arxiv.org/abs/2607.25718" rel="noopener">
+          <span class="pub-thumb-label">AAAI ’27</span>
+          <img src="assets/img/pub/hyset.png" alt="HYSET framework" width="380" height="238" loading="lazy">
+        </a>
+        <div class="pub-details">
+          <div class="pub-title">Tools Are Not Islands: Set-Level Tool Retrieval for LLM Agents via Query-Conditioned Hyperedge Prediction</div>
+          <div class="pub-authors"><span class="me">Xinyi Hong</span>, Pinjun Dong, Xinyang Yu, Binyan Jiang<sup>*</sup></div>
+          <div class="pub-venue">
+            <strong>Accepted at AAAI 2027 · Main Track</strong>
+            <a class="pub-badge" href="https://arxiv.org/abs/2607.25718" rel="noopener">arXiv:2607.25718</a>
+          </div>
+          <div class="pub-links">
+            <a class="pub-btn" href="https://arxiv.org/abs/2607.25718" rel="noopener">arXiv</a>
+            <a class="pub-btn" href="https://arxiv.org/pdf/2607.25718" rel="noopener">PDF</a>
+            <button class="pub-btn citation-btn" type="button" data-paper="hyset">BibTeX</button>
+            <a class="pub-btn" href="https://github.com/stormwther18/HYSET" rel="noopener">GitHub</a>
+            <a class="pub-btn" href="https://huggingface.co/stormwther18/HOTS-assets" rel="noopener">Hugging Face</a>
+            <a class="pub-btn" href="https://stormwther18-hyset-demo.hf.space" rel="noopener">Live Demo</a>
+          </div>
+        </div>
+      </article>
+
       <article class="pub-item" data-tags="all foundation embodied statml">
         <a class="pub-thumb pub-thumb--paper" href="https://arxiv.org/abs/2610.23053" rel="noopener">
           <img src="assets/img/pub/model-to-policy.png" alt="First page of Unifying Embodied Foundation Models via a Model-to-Policy Formulation" width="1162" height="1492" loading="lazy">
@@ -220,28 +246,6 @@
         </div>
       </article>
 
-      <article class="pub-item" data-tags="all agent statml">
-        <a class="pub-thumb" href="https://arxiv.org/abs/2607.25718" rel="noopener">
-          <img src="assets/img/pub/hyset.png" alt="HYSET framework" width="380" height="238" loading="lazy">
-        </a>
-        <div class="pub-details">
-          <div class="pub-title">Tools Are Not Islands: Set-Level Tool Retrieval for LLM Agents via Query-Conditioned Hyperedge Prediction</div>
-          <div class="pub-authors"><span class="me">Xinyi Hong</span>, Pinjun Dong, Xinyang Yu, Binyan Jiang<sup>*</sup></div>
-          <div class="pub-venue">
-            Under review, AAAI Conference on Artificial Intelligence (AAAI), 2027
-            <a class="pub-badge" href="https://arxiv.org/abs/2607.25718" rel="noopener">arXiv:2607.25718</a>
-          </div>
-          <div class="pub-links">
-            <a class="pub-btn" href="https://arxiv.org/abs/2607.25718" rel="noopener">arXiv</a>
-            <a class="pub-btn" href="https://arxiv.org/pdf/2607.25718" rel="noopener">PDF</a>
-            <button class="pub-btn citation-btn" type="button" data-paper="hyset">BibTeX</button>
-            <a class="pub-btn" href="https://github.com/stormwther18/HYSET" rel="noopener">GitHub</a>
-            <a class="pub-btn" href="https://huggingface.co/stormwther18/HOTS-assets" rel="noopener">Hugging Face</a>
-            <a class="pub-btn" href="https://stormwther18-hyset-demo.hf.space" rel="noopener">Live Demo</a>
-          </div>
-        </div>
-      </article>
-
       <article class="pub-item" data-tags="all genai statml">
         <a class="pub-thumb" href="https://arxiv.org/abs/2605.16836" rel="noopener">
           <img src="assets/img/pub/hyvint.png" alt="HYVINT framework" width="380" height="238" loading="lazy">
@@ -250,7 +254,7 @@
           <div class="pub-title">HYVINT: Intensity-Driven Hypergraph Generation with Variational Embeddings</div>
           <div class="pub-authors"><span class="me">Xinyi Hong</span>, Shuntuo Xu, Zhou Yu<sup>*</sup></div>
           <div class="pub-venue">
-            Under review, AAAI Conference on Artificial Intelligence (AAAI), 2027
+            Under review, Journal of Computational and Graphical Statistics (JCGS)
             <a class="pub-badge" href="https://arxiv.org/abs/2605.16836" rel="noopener">arXiv:2605.16836</a>
           </div>
           <div class="pub-links">
@@ -262,14 +266,20 @@
       </article>
 
       <article class="pub-item" data-tags="all statml">
-        <span class="pub-thumb">
+        <a class="pub-thumb" href="https://arxiv.org/abs/2611.20660" rel="noopener">
           <img src="assets/img/pub/mixed-oil.png" alt="Mixed oil length prediction" width="380" height="238" loading="lazy">
-        </span>
+        </a>
         <div class="pub-details">
           <div class="pub-title">Enhancing Mixed Oil Length Prediction through Graph Representation Learning</div>
-          <div class="pub-authors"><span class="me">Xinyi Hong</span>, Hai Shu, Zhaoyang Zhang, Jiahao Wang, Lei Chen, Yanfeng Yang<sup>*</sup>, Ziqi Chen<sup>*</sup></div>
+          <div class="pub-authors"><span class="me">Xinyi Hong</span>, Hai Shu, Zhaoyang Zhang, Lei Chen, Yanfeng Yang<sup>*</sup>, Ziqi Chen<sup>*</sup></div>
           <div class="pub-venue">
-            Under review, Journal of Pipeline Science and Engineering
+            Under review, Statistical Theory and Related Fields (STARF)
+            <a class="pub-badge" href="https://arxiv.org/abs/2611.20660" rel="noopener">arXiv:2611.20660</a>
+          </div>
+          <div class="pub-links">
+            <a class="pub-btn" href="https://arxiv.org/abs/2611.20660" rel="noopener">arXiv</a>
+            <a class="pub-btn" href="https://arxiv.org/pdf/2611.20660" rel="noopener">PDF</a>
+            <button class="pub-btn citation-btn" type="button" data-paper="mixed_oil">BibTeX</button>
           </div>
         </div>
       </article>
@@ -428,6 +438,15 @@ window.CITATIONS = {
   author  = {Hong, Xinyi and Xu, Shuntuo and Yu, Zhou},
   journal = {arXiv preprint arXiv:2605.16836},
   year    = {2026}
+}`,
+  mixed_oil: `@misc{hong2026enhancingmixedoillength,
+  title         = {Enhancing Mixed Oil Length Prediction through Graph Representation Learning},
+  author        = {Xinyi Hong and Hai Shu and Zhaoyang Zhang and Lei Chen and Yanfeng Yang and Ziqi Chen},
+  year          = {2026},
+  eprint        = {2611.20660},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2611.20660}
 }`
 };
 </script>

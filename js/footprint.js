@@ -26,6 +26,7 @@
     PRT: 'pt', MAR: 'ma'
   };
   function flag(place) {
+    if (place.country === 'TWN') return el('span', 'fp-flag fp-flag-emoji', '🇹🇼');
     var code = FLAG[place.country];
     if (!code) return null;
     var img = el('img', 'fp-flag');

@@ -66,6 +66,9 @@ window.FOOTPRINT = {
     { name: 'Hong Kong',  country: 'HKG', lat: 22.32, lon: 114.17, first: '2023-10', photos: [] },
     { name: 'Macau',      country: 'MAC', lat: 22.19, lon: 113.54, first: '2024-04', photos: [] },
 
+    /* --- Taiwan: region-level pin until a city and visit date are specified. */
+    { name: 'Taiwan', country: 'TWN', lat: 23.70, lon: 120.96, first: '', photos: [] },
+
     /* --- Southeast Asia ---------------------------------------------- */
     { name: 'Singapore',      country: 'SGP', lat:  1.35, lon: 103.82, first: '2024-03', photos: [] },
     { name: 'Kuala Lumpur',   country: 'MYS', lat:  3.14, lon: 101.69, first: '2024-03', photos: [] },
